@@ -27,7 +27,7 @@ The project aims to build a semantic web platform for managing and exploring the
 - **Status:** In progress
 - **Location:** This Wiki
 
-## 2. System Architecture and Design Documentation
+### 2. System Architecture and Design Documentation
 - **Description:** Service-oriented architecture of the Web application, including system modules, data flows, and design decisions.
 - **Artifacts:**
   - C4 Model diagrams (Context, Container)
