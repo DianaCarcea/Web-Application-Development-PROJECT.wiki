@@ -72,7 +72,7 @@ It transitions Romanian national heritage data from a siloed existence to an act
   </details>
 
 - **Status:** Completed
-- **Location:** Detailed explanation available in **[Technical Report - Chapter 5](/docs/report.html#architecture)**
+- **Location:** Detailed explanation available in **[Technical Report - Chapter 5](https://htmlpreview.github.io/?https://github.com/DianaCarcea/Web-Application-Development-PROJECT/blob/main/docs/Scholarly%20HTML/Scholarly%20HTML.html#architecture)**
 
 ### 3. API Specification
 - **Description:** Formal specification of the application REST API (OpenAPI 3.0), generated via springdoc-openapi. Includes detailed schemas for Artists and Artworks, along with pragmatic usage examples.
@@ -91,7 +91,7 @@ It transitions Romanian national heritage data from a siloed existence to an act
 ### 4. Technical Report (Scholarly HTML)
 - **Description:** Comprehensive technical report describing data models, APIs, RDF knowledge modeling, SPARQL queries, and Linked Data compliance.
 - **Status:** Completed
-- **Location:** [Read Technical Report](/docs/Scholarly%20HTML.html)
+- **Location:** [Read Technical Report](https://htmlpreview.github.io/?https://github.com/DianaCarcea/Web-Application-Development-PROJECT/blob/main/docs/Scholarly%20HTML/Scholarly%20HTML.html)
 
 ### 5. Deployed Web Application
 - **Description:** The fully implemented **Spring Boot** solution. The application is configured for local deployment via the embedded Tomcat server.
