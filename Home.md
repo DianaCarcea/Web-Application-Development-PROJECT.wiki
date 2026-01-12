@@ -98,7 +98,7 @@ It transitions Romanian national heritage data from a siloed existence to an act
   - **Entry Point:** To run the application, execute the main class: `src/main/java/com/example/backend/BackendApplication.java`.
   - **Access:** Once started, the web interface is available at `http://localhost:8080`.
 - **Status:** Completed
-- **Location:** [View Source Code Root](/)
+- **Location:** [View Source Code Root](https://github.com/DianaCarcea/Web-Application-Development-PROJECT)
 
 ## External Data Sources & Standards
 The project pragmatically integrates the following sources and standards to ensure interoperability and semantic richness:
