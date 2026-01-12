@@ -50,32 +50,69 @@ It transitions Romanian national heritage data from a siloed existence to an act
 ### 2. System Architecture and Design Documentation
 - **Description:** The ArP platform follows a Hybrid Spring MVC Architecture, designed to serve both human users (via HTML/Thymeleaf) and automated clients (via REST/JSON). The system is built upon Spring Boot and uses Apache Jena as an embedded Semantic Knowledge Graph. The architecture is documented using the C4 Model approach to visualize the system at different levels of abstraction.
 - **Artifacts:**
-<details>
+  <details>
   <summary>Click to view C4 Diagrams</summary>
-  - C4 Model diagrams (Context, Container, Component, Class)
-</details>
-- **Status:** Planned
-- **Location:** To be added
+
+  #### Level 1: System Context
+  *Illustrates the ArP Digital Catalog within the ecosystem of Web Visitors, Developers, and External Data Sources (Wikidata, Getty).*
+
+  ![System Context Diagram](https://raw.githubusercontent.com/DianaCarcea/Web-Application-Development-PROJECT/main/C4_Diagrams/C4_context_layer.png)
+
+  #### Level 2: Container Diagram
+  *Shows the high-level execution units: Spring Boot App, RDF File Storage, In-Memory Jena Graph, and ETL Modules.*
+  ![Container Diagram](https://github.com/DianaCarcea/Web-Application-Development-PROJECT/blob/main/C4_Diagrams/C4_container_layer.png)
+
+  #### Level 3: Component Diagram (Backend)
+  *Details the internal Spring Boot components: Web vs. API Controllers, Services, and Repositories.*
+  ![Container Diagram](https://github.com/DianaCarcea/Web-Application-Development-PROJECT/blob/main/C4_Diagrams/C4_component_layer.png)
+
+  #### Level 4: Class Diagram (Domain Model)
+  *Shows the Java class hierarchy, including Entities (Artist, Artwork), Controllers, and the ETL Fetchers used for data ingestion.*
+  ![Class Diagram](https://github.com/DianaCarcea/Web-Application-Development-PROJECT/blob/main/C4_Diagrams/C4_class_layer.png)
+  </details>
+
+- **Status:** Completed
+- **Location:** Detailed explanation available in **[Technical Report - Chapter 5](/docs/report.html#architecture)**
 
 ### 3. API Specification
-- **Description:** Formal specification of the application API, exposed via REST (OpenAPI) or GraphQL.
-- **Status:** Planned
-- **Location:** To be added
+- **Description:** Formal specification of the application REST API (OpenAPI 3.0), generated via springdoc-openapi. Includes detailed schemas for Artists and Artworks, along with pragmatic usage examples.
+- **Artifacts:**
+  <details>
+  <summary>Click to view Swagger UI Interface</summary>
+
+  *The interactive documentation allowing developers to test endpoints (Artist API, Artwork API, SPARQL) directly in the browser.*
+  ![OpenAPI Definition](https://github.com/DianaCarcea/Web-Application-Development-PROJECT/blob/main/images/OpenAPI_Definition_image.png)
+  
+  </details>
+
+- **Status:** Implemented
+- **Location:** Interactive UI available at http://localhost:8080/swagger-ui.html (when running locally)
 
 ### 4. Technical Report (Scholarly HTML)
 - **Description:** Comprehensive technical report describing data models, APIs, RDF knowledge modeling, SPARQL queries, and Linked Data compliance.
-- **Status:** Planned
-- **Location:** To be added
+- **Status:** Completed
+- **Location:** [Read Technical Report](/docs/Scholarly%20HTML.html)
 
 ### 5. Deployed Web Application
-- **Description:** Fully implemented and deployed version of the ArP platform.
-- **Status:** Planned
-- **Location:** To be added
+- **Description:** The fully implemented **Spring Boot** solution. The application is configured for local deployment via the embedded Tomcat server.
+  - **Entry Point:** To run the application, execute the main class: `src/main/java/com/example/backend/BackendApplication.java`.
+  - **Access:** Once started, the web interface is available at `http://localhost:8080`.
+- **Status:** Completed
+- **Location:** [View Source Code Root](/)
 
-## External Data Sources
-- Wikidata
-- DBpedia
-- Europeana
+## External Data Sources & Standards
+The project pragmatically integrates the following sources and standards to ensure interoperability and semantic richness:
 
-## Further Development
-This Wiki will be continuously updated to reflect the current status of the project and to reference newly delivered artifacts.
+* **CIMEC (LIDO XML):** The primary source for Romanian heritage metadata, ingested and transformed into RDF.
+* **Wikidata:** Used for enriching artist biographies (via SPARQL federation) and fetching international artwork details.
+* **Getty Vocabularies (AAT, ULAN, TGN):** Used for standardizing materials, categories, and museum identities via `skos:exactMatch` links.
+* **PROV-O:** The W3C standard ontology used for modeling the provenance history (creation, transfer, acquisition) of the artworks.
+
+## Development & Architecture
+The solution is built upon a **Spring Boot** backend acting as a bridge between the **Apache Jena** semantic store and the client.
+
+It exposes a dual-interface architecture:
+1.  **Human-Friendly:** A server-side rendered HTML interface using **Thymeleaf**.
+2.  **Machine-Readable:** A RESTful API returning **JSON** and a compliant **SPARQL** endpoint.
+
+This design ensures strict compliance with **Linked Data principles**, allowing both browser-based exploration and programmatic consumption of the knowledge graph.
