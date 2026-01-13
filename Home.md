@@ -93,7 +93,12 @@ It transitions Romanian national heritage data from a siloed existence to an act
 - **Status:** Completed
 - **Location:** [Read Technical Report](https://htmlpreview.github.io/?https://github.com/DianaCarcea/Web-Application-Development-PROJECT/blob/main/docs/Scholarly%20HTML/Scholarly%20HTML.html)
 
-### 5. Deployed Web Application
+### 5. User Guide (Scholarly HTML)
+- **Description:** A comprehensive manual formatted in Scholarly HTML, detailing the application's interface, features (Artist Catalog, Provenance View), and usage scenarios (including SPARQL querying).
+- **Status:** Completed
+- **Location:** [Read User Guide](https://htmlpreview.github.io/?https://github.com/DianaCarcea/Web-Application-Development-PROJECT/blob/main/docs/Scholarly%20HTML%20-%20User%20Guide/Scholarly%20HTML.html) | [Watch Video Demo](https://www.youtube.com/watch?v=LJwkH9yU0rY)
+
+### 6. Deployed Web Application
 - **Description:** The fully implemented **Spring Boot** solution. The application is configured for local deployment via the embedded Tomcat server.
   - **Entry Point:** To run the application, execute the main class: `src/main/java/com/example/backend/BackendApplication.java`.
   - **Access:** Once started, the web interface is available at `http://localhost:8080`.
