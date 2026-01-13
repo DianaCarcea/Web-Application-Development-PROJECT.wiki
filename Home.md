@@ -45,7 +45,7 @@ It transitions Romanian national heritage data from a siloed existence to an act
 ### 1. Public Project Wiki
 - **Description:** This Wiki documents the project evolution and serves as the main entry point for all deliverables.
 - **Status:** Completed
-- **Location:** This Wiki
+- **Location:** [This Wiki](https://github.com/DianaCarcea/Web-Application-Development-PROJECT/wiki)
 
 ### 2. System Architecture and Design Documentation
 - **Description:** The ArP platform follows a Hybrid Spring MVC Architecture, designed to serve both human users (via HTML/Thymeleaf) and automated clients (via REST/JSON). The system is built upon Spring Boot and uses Apache Jena as an embedded Semantic Knowledge Graph. The architecture is documented using the C4 Model approach to visualize the system at different levels of abstraction.
